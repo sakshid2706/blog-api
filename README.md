@@ -13,24 +13,24 @@ This project demonstrates backend concepts like:
 * Ownership-based authorization
 
 #Features
-###- User Management
+- User Management
   * Register new User
   * Secure login with JWT authentication
   * Password hashing for secure credential storage
   * Retrieve and Manage User Information
-- ###Post Management
+- Post Management
   * Create Blog Post
   * Retrieve all posts
   * Retrieve posts created by authenticated user
   * Delete posts with ownership validation
-- ###Authentication and Authorization
+- Authentication and Authorization
   * JWT-based authentication
   * Role based access-control (Admin/User)
   * Protected endpoints requiring authentication
-- ###Pagination
+- Pagination
   * Offset/limit pagination for public post listing
   * Page-based pagination for user-specific posts
-- ###Security
+- Security
   * Password hashing using Werkzeug
   * Identity verification using JWT tokens
   * Ownership checks to prevent unauthorized modifications
