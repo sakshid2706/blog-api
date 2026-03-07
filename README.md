@@ -1,2 +1,51 @@
-# blog-api
-RESTful Blog API with JWT authentication, pagination, and relational data modeling using Flask and SQLAlchemy.
+# Flask Blogging Platform REST API
+
+A secure RESTful backend service for a blogging platform built using Flask.
+The API allows users to register, authenticate using JWT tokens, and create and manage blog posts.
+
+This project demonstrates backend concepts like:
+* RESTful API design
+* JWT-based authentication
+* Role-based access control
+* Secure password hashing
+* Database modeling with SQLAlchemy
+* Pagination and query filtering
+* Ownership-based authorization
+
+#Features
+- ###User Management
+  * Register new User
+  * Secure login with JWT authentication
+  * Password hashing for secure credential storage
+  * Retrieve and Manage User Information
+- ###Post Management
+  * Create Blog Post
+  * Retrieve all posts
+  * Retrieve posts created by authenticated user
+  * Delete posts with ownership validation
+- ###Authentication and Authorization
+  * JWT-based authentication
+  * Role based access-control (Admin/User)
+  * Protected endpoints requiring authentication
+- ###Pagination
+  * Offset/limit pagination for public post listing
+  * Page-based pagination for user-specific posts
+- ###Security
+  * Password hashing using Werkzeug
+  * Identity verification using JWT tokens
+  * Ownership checks to prevent unauthorized modifications
+
+# Tech Stack
+### Backend
+* Python
+* Flask
+
+### Database
+* SQLite
+* SQLAlchemy ORM
+
+### Authentication
+* Flask-JWT-Extended
+
+### Security
+* Werkzeug password hashing
