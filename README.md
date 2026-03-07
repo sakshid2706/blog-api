@@ -57,7 +57,8 @@ This project demonstrates backend concepts like:
 One user can have many posts (one to many relationship)
 
 
-#API Endpoints
+# API Endpoints
+
 POST   /register
 POST   /login
 GET    /profile
@@ -75,3 +76,60 @@ DELETE /posts/<post_id>
 GET    /myposts
 
 GET    /admin-only
+
+# API Endpoints
+## 1) Register User
+   ### Endpoint
+   POST /register
+
+   ### Command
+   % curl -X POST http://127.0.0.1:5000/register \
+   -H "Content-Type: application/json" \
+   -d '{"username":"sakshi","email":"sakshi@test.com","password":"password123"}'
+
+   ### Output
+   {
+     "message": "User registered"
+   }
+   <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/0015faaa-808d-4f83-9bef-93b1e652bee9" />
+
+ ## 2) Login (Get JWT Token)
+   ### Endpoint
+   POST /login
+
+   ### Output
+   "access_token": "eyJhbGciOiJIU..",
+   "user": {
+     "id": 5,
+     "role": "user"
+   }
+ }
+
+ ## 3) Create POST 
+   ### Endpoint
+   POST /posts
+
+
+   ### Command
+   curl -X POST http://127.0.0.1:5000/posts \
+   -H "Authorization: Bearer $TOKEN" \
+   -H "Content-Type: application/json" \
+   -d '{
+   "title": "Blog API",      
+   "content": "This Project has Authentication, Pagination etc features"
+   }'
+   {
+     "message": "Post created successfully",
+     "post_id": 8
+   }
+
+## 4) Get All Posts
+   ### Endpoint
+   GET /posts
+
+   
+<img width="1138" height="368" alt="image" src="https://github.com/user-attachments/assets/bdbda473-ae2e-48da-b213-8387e274c4fb" />
+
+       
+ 
+    
