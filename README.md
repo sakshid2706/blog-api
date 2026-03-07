@@ -13,7 +13,7 @@ This project demonstrates backend concepts like:
 * Ownership-based authorization
 
 #Features
-- ###User Management
+###- User Management
   * Register new User
   * Secure login with JWT authentication
   * Password hashing for secure credential storage
