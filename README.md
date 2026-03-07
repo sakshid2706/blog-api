@@ -51,5 +51,5 @@ This project demonstrates backend concepts like:
 * Werkzeug password hashing
 
 # Database Schema
-<img width="700" height="450" alt="image" src="https://github.com/user-attachments/assets/424e5c23-e537-4f24-b935-40cb55c2c204" />
-
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/424e5c23-e537-4f24-b935-40cb55c2c204" />
+One user can have many posts (one to many relationship)
