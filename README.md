@@ -49,3 +49,7 @@ This project demonstrates backend concepts like:
 
 ### Security
 * Werkzeug password hashing
+
+# Database Schema
+<img width="820" height="590" alt="image" src="https://github.com/user-attachments/assets/424e5c23-e537-4f24-b935-40cb55c2c204" />
+
