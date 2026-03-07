@@ -12,7 +12,7 @@ This project demonstrates backend concepts like:
 * Pagination and query filtering
 * Ownership-based authorization
 
-#Features
+# Features
 - User Management
   * Register new User
   * Secure login with JWT authentication
@@ -91,7 +91,7 @@ GET    /admin-only
    {
      "message": "User registered"
    }
-   <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/0015faaa-808d-4f83-9bef-93b1e652bee9" />
+   <img width="400" height="250" alt="image" src="https://github.com/user-attachments/assets/0015faaa-808d-4f83-9bef-93b1e652bee9" />
 
  ## 2) Login (Get JWT Token)
    ### Endpoint
@@ -145,7 +145,7 @@ GET    /admin-only
        "user_id": 6
      },
    
-   <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/bdbda473-ae2e-48da-b213-8387e274c4fb" />
+   <img width="300" height="250" alt="image" src="https://github.com/user-attachments/assets/bdbda473-ae2e-48da-b213-8387e274c4fb" />
 
 
  ## 5) Retrieve my posts
