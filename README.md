@@ -17,7 +17,8 @@ This project demonstrates backend concepts like:
   * Register new User
   * Secure login with JWT authentication
   * Password hashing for secure credential storage
-  * Retrieve and Manage User Information
+  * Retrieve, update, and delete user accounts
+  * Email uniqueness validation
 - Post Management
   * Create Blog Post
   * Retrieve all posts
@@ -25,15 +26,16 @@ This project demonstrates backend concepts like:
   * Delete posts with ownership validation
 - Authentication and Authorization
   * JWT-based authentication
-  * Role based access-control (Admin/User)
+  * Role-based access control for admin endpoints
   * Protected endpoints requiring authentication
 - Pagination
   * Offset/limit pagination for public post listing
   * Page-based pagination for user-specific posts
+  * Maximum query limit enforcement
 - Security
   * Password hashing using Werkzeug
   * Identity verification using JWT tokens
-  * Ownership checks to prevent unauthorized modifications
+  * Post ownership enforced via JWT identity
 
 # Tech Stack
 ### Backend
@@ -53,3 +55,23 @@ This project demonstrates backend concepts like:
 # Database Schema
 <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/424e5c23-e537-4f24-b935-40cb55c2c204" />
 One user can have many posts (one to many relationship)
+
+
+#API Endpoints
+POST   /register
+POST   /login
+GET    /profile
+
+GET    /users
+GET    /users/<id>
+POST   /users
+PUT    /users/<id>
+DELETE /users/<id>
+
+GET    /posts
+POST   /posts
+DELETE /posts/<post_id>
+
+GET    /myposts
+
+GET    /admin-only
