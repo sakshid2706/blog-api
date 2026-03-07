@@ -127,9 +127,100 @@ GET    /admin-only
    ### Endpoint
    GET /posts
 
+   ## Command and Output
+   curl "http://127.0.0.1:5000/posts?limit=8&offset=0"
+ {
+   "count": 7,
+   "posts": [
+     {
+       "content": "This Project has Authentication, Pagination etc features",
+       "id": 8,
+       "title": "Blog API",
+       "user_id": 5
+     },
+     {
+       "content": "This movie has 3 parts.",
+       "id": 7,
+       "title": "Narnia",
+       "user_id": 6
+     },
    
-<img width="1138" height="368" alt="image" src="https://github.com/user-attachments/assets/bdbda473-ae2e-48da-b213-8387e274c4fb" />
+   <img width="200" height="100" alt="image" src="https://github.com/user-attachments/assets/bdbda473-ae2e-48da-b213-8387e274c4fb" />
 
+
+ ## 5) Retrieve my posts
+   ### Endpoint
+   GET /myposts?page=1&per_page=5
+
+   ## Command and Output
+   url -X GET "http://127.0.0.1:5000/myposts?page=1&per_page=5" \
+-H "Authorization: Bearer $TOKEN"
+{
+  "current_page": 1,
+  "posts": [
+    {
+    "content": "GoodReads give you good recommendations",
+    "id": 6,
+    "title": "When you read"
+    },
+    {
+    "content": "This Project has Authentication, Pagination etc features",
+    "id": 8,
+    "title": "Blog API"
+    }
+    ],
+  "total_pages": 1,
+  "total_posts": 2
+}
+
+ ## 6) Delete Post (Ownership Check)
+ ### Endpoint
+ DELETE /posts/1
+
+ ### Command and output
+ curl -X DELETE http://127.0.0.1:5000/posts/1 \
+-H "Authorization: Bearer $TOKEN"
+{
+  "message": "You are not allowed to delete this post"
+}
+
+Output when the owner of the post is logged in and hits endpoint
+curl -X DELETE http://127.0.0.1:5000/posts/1 \
+-H "Authorization: Bearer $TOKEN"
+{
+  "message": "Post deleted successfully"
+}
+
+
+## 7) Access admin Endpoint
+### Endpoint
+/admin-only
+
+### Command and Output
+curl -X GET http://127.0.0.1:5000/admin-only \
+-H "Authorization: Bearer $TOKEN"
+{
+  "message": "Welcome Admin"
+}
+
+
+## 8) Security
+### Command and output
+% curl -X POST http://127.0.0.1:5000/posts \
+-H "Content-Type: application/json" \
+-d '{"title":"hack","content":"test"}'
+{
+  "msg": "Missing Authorization Header"
+}
+
+
+# Future Improvement
+* Post update endpoint
+* API input validation using Pydantic/Marshmallow
+* Unit and integration testing
+* Docker containerization
+* API documentation with Swagger/OpenAPI
+* Search and filtering for posts
        
  
     
